@@ -98,6 +98,7 @@ __pycache__/
 /tools/xverif_lsf.env.json
 /mk/local.mk
 
+/dist/
 xdebug/build/
 xcov/build/
 xcov/bin/
